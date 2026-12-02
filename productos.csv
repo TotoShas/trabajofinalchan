@@ -1,0 +1,6 @@
+ID,IdCategoria,CodigoBarras,Nombre,Categoria,PrecioVenta,StockActual,Activo
+1,1,750001,Cuaderno,Papelería,25.0,20,false
+2,1,750002,Pluma,Papelería,8.0,45,false
+3,1,750003,Carpeta,Papelería,18.0,12,false
+4,2,32423,rrr,prueba,333.0,2,true
+5,4,21312,eewe,www,2323.0,4,true
