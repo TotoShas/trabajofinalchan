@@ -1,3 +1,4 @@
-ID,IdVenta,IdProducto,NombreProducto,Cantidad,PrecioUnitario,Subtotal
++ID,IdVenta,IdProducto,NombreProducto,Cantidad,PrecioUnitario,Subtotal
 1,1,4,eee,5,222.0,1110.0
 2,2,4,eee,5,222.0,1110.0
+3,3,5,eewe,3,2323.0,6969.0
